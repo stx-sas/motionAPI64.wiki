@@ -1,6 +1,6 @@
 Welcome to the motionAPI64 Examples wiki!<br/>
 
-Example 1<br/>
+CPP Example 1<br/>
 [https://cdn.rawgit.com/stx-sas/motionAPI64/dbfc2a5d/Examples/example1/DemoMCCpp/DemoMCCpp/html/index.html Example Documentation]<br/>
 [https://cdn.rawgit.com/stx-sas/motionAPI64/dbfc2a5d/Examples/example1/DemoMCCpp/DemoMCCpp/html/_k_m_api_8h.html API Reference]<br/>
 [https://cdn.rawgit.com/stx-sas/motionAPI64/dbfc2a5d/Examples/example1/DemoMCCpp/DemoMCCpp/html/_demo_dlg_8cpp_source.html Main of Example]<br/>
